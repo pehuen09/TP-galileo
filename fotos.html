@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería de imágenes, modalidades y horarios de la Técnica 5 Galileo Galilei.">
+    <title>Galería | Técnica 5 Galileo Galilei</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="imagenes/escudo-galileo.png" alt="Escudo de la E.E.S.T. N.º 5">
+            <span>Galileo Galilei <small>Escuela Secundaria Técnica N.º 5</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <nav class="nav" id="mainNav">
+            <a href="index.html">Inicio</a>
+            <a class="active" href="fotos.html">Galería y modalidades</a>
+        </nav>
+    </header>
+
+    <main class="gallery-main">
+        <section class="page-title">
+            <p class="eyebrow">E.E.S.T. N.º 5 · Galileo Galilei</p>
+            <h1>Galería de <span>imágenes</span></h1>
+            <p>Seleccioná una tarjeta para ampliar la imagen y conocer más.</p>
+        </section>
+
+        <section class="gallery-grid" aria-label="Galería de la escuela">
+            <button class="gallery-card schedule-card" id="horarios" data-image="imagenes/horarios.png"
+                data-title="Horarios escolares"
+                data-description="La imagen funciona como espacio informativo. Los horarios exactos deben confirmarse con la escuela y completarse en el archivo horarios.png.">
+                <img src="imagenes/horarios.png" alt="Gráfico informativo de horarios escolares">
+                <span class="card-overlay"><small>INFORMACIÓN</small><strong>Horarios de la escuela</strong><em>Ver imagen ↗</em></span>
+            </button>
+
+            <button class="gallery-card" data-image="imagenes/multimedios.png"
+                data-title="Modalidad Multimedios"
+                data-description="Una modalidad vinculada con la comunicación y la creación de contenidos en distintos formatos.">
+                <img src="imagenes/multimedios.png" alt="Diseño de la modalidad Multimedios en color violeta">
+                <span class="card-overlay"><small>MODALIDAD</small><strong>Multimedios</strong><em>Ver imagen ↗</em></span>
+            </button>
+
+            <button class="gallery-card" data-image="imagenes/programacion.png"
+                data-title="Modalidad Programación"
+                data-description="Un área orientada al pensamiento lógico, los algoritmos y el desarrollo de programas.">
+                <img src="imagenes/programacion.png" alt="Diseño de la modalidad Programación en color verde">
+                <span class="card-overlay"><small>MODALIDAD</small><strong>Programación</strong><em>Ver imagen ↗</em></span>
+            </button>
+
+            <button class="gallery-card" data-image="imagenes/informatica.png"
+                data-title="Modalidad Informática"
+                data-description="Un área relacionada con los sistemas informáticos, el hardware, el software y las tecnologías digitales.">
+                <img src="imagenes/informatica.png" alt="Diseño de la modalidad Informática en color azul">
+                <span class="card-overlay"><small>MODALIDAD</small><strong>Informática</strong><em>Ver imagen ↗</em></span>
+            </button>
+        </section>
+
+        <section class="gallery-help">
+            <div>
+                <p class="eyebrow">Explorá la galería</p>
+                <h2>Una imagen, más información.</h2>
+            </div>
+            <p>Hacé clic en cualquiera de las imágenes para abrirla en una ventana ampliada. Podés cerrarla con la cruz, haciendo clic afuera o presionando Escape.</p>
+        </section>
+    </main>
+
+    <div class="modal" id="imageModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar ventana">×</button>
+            <img id="modalImage" src="" alt="">
+            <div class="modal-caption">
+                <p class="eyebrow">GALILEO GALILEI</p>
+                <h2 id="modalTitle"></h2>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p><strong>E.E.S.T. N.º 5 · Galileo Galilei</strong><br>General San Martín, Buenos Aires</p>
+        <p class="footer-note">Sitio realizado como proyecto educativo.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
